@@ -1,0 +1,15 @@
+class Solution {
+    public ArrayList<Integer> decodeArray(int[] presum) {
+        // code here
+        ArrayList<Integer> res=new ArrayList<>();
+        for(int i=0;i<presum.length;i++){
+            if(i==0){
+                res.add(presum[0]);
+            }
+            else{
+                res.add(presum[i]-presum[i-1]);
+            }
+        }
+        return res;
+    }
+}
